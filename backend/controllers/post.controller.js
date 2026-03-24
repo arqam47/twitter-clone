@@ -28,7 +28,7 @@ export const createPost = async (req, res) => {
     })
 
     await newPost.save()
-    res.staus(201).json(newPost)
+    res.status(201).json(newPost)
   } catch (error) {
     res.status(500).json({ error: 'Internal Server Error' })
     console.log('Error in createPost controller: ', error)
